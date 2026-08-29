@@ -1,0 +1,32 @@
+{
+  "name": "pi-peak-hours",
+  "version": "1.0.0",
+  "description": "Peak/off-peak billing-hours indicator for LLM APIs (DeepSeek, GLM Coding Plan) in the pi coding agent.",
+  "keywords": [
+    "pi-package",
+    "pi-coding-agent",
+    "tui"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/oglenyaboss/pi-peak-hours.git"
+  },
+  "type": "module",
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ],
+    "image": "https://raw.githubusercontent.com/oglenyaboss/pi-peak-hours/main/docs/screenshots/peak.svg"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test test/",
+    "selfcheck": "node --experimental-strip-types scripts/selfcheck.ts",
+    "check": "npm run typecheck && npm run test && npm run selfcheck"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@types/node": "24.12.4"
+  },
+  "license": "MIT"
+}
