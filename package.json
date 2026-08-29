@@ -1,6 +1,6 @@
 {
   "name": "pi-peak-hours",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Peak/off-peak billing-hours indicator for LLM APIs (DeepSeek, GLM Coding Plan) in the pi coding agent.",
   "keywords": [
     "pi-package",
