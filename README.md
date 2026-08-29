@@ -14,6 +14,8 @@ Some LLM providers bill peak hours at up to 2× the off-peak rate. This extensio
  (your footer — untouched)
 ```
 
+![pi-peak-hours in action](docs/screenshots/peak.png)
+
 - **Silent when off-peak.** No news, no noise — the widget is hidden entirely.
 - **One line during peak.** Names the providers that are in peak and when it ends, in your local timezone.
 - **`/peak`** — the full picture on demand: current phase, windows in your timezone, next flip, sources.
