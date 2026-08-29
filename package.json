@@ -16,7 +16,7 @@
     "extensions": [
       "./src/index.ts"
     ],
-    "image": "https://raw.githubusercontent.com/oglenyaboss/pi-peak-hours/main/docs/screenshots/peak.svg"
+    "image": "https://raw.githubusercontent.com/oglenyaboss/pi-peak-hours/main/docs/screenshots/peak.png"
   },
   "scripts": {
     "typecheck": "tsc --noEmit",
