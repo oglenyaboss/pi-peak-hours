@@ -4,15 +4,6 @@
 
 Some LLM providers bill peak hours at up to 2× the off-peak rate. This extension shows — right above your editor — when the model you're paying for is currently expensive, and how long until it gets cheap.
 
-```
- ...chat...
-
- ⚡ DS until 15:00 · GLM until 15:00     ← this line appears only during peak hours
-─────────────────────────────────────
- > _
-─────────────────────────────────────
- (your footer — untouched)
-```
 
 ![pi-peak-hours in action](docs/screenshots/peak.png)
 
